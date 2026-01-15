@@ -20,8 +20,13 @@ function getComputerChoice () {
             randomChoice = "scissors";
             break;
     }
-    
+
     return randomChoice;
 }
 
+function getHumanChoice() {
+    return prompt("Enter rock, paper or scissors"); 
+}
+
 getComputerChoice();
+getHumanChoice();
