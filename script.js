@@ -1,6 +1,7 @@
 console.log("Game: Rock, Paper, Scissors");
 
 const btns = document.querySelector("#btn-container");
+const res = document.querySelector("#result");
 
 function getRandomNumber(min, max) {
   // return number between min and max inclusive
@@ -29,40 +30,31 @@ function getComputerChoice() {
 function playRound(humanChoice, computerChoice) {
   // make user choice case-insensitive
   if (humanChoice === "rock" && computerChoice === "scissors") {
-    console.log("You win! Rock beats Scissors");
-    return 1;
+    res.textContent = "You win! Rock beats Scissors";
   }
   if (humanChoice === "rock" && computerChoice === "paper") {
-    console.log("You lose! Paper beats Rock");
-    return -1;
+    res.textContent = "You lose! Paper beats Rock";
   }
   if (humanChoice === "rock" && computerChoice === "rock") {
-    console.log("It's a tie! Rock ties rock");
-    return 0;
+    res.textContent = "It's a tie! Rock ties rock";
   }
   if (humanChoice === "paper" && computerChoice === "rock") {
-    console.log("You win! Paper beats Rock");
-    return 1;
+    res.textContent = "You win! Paper beats Rock";
   }
   if (humanChoice === "paper" && computerChoice === "scissors") {
-    console.log("You lose! Scissors beats Paper");
-    return -1;
+    res.textContent = "You lose! Scissors beats Paper";
   }
   if (humanChoice === "paper" && computerChoice === "paper") {
-    console.log("It's a tie! Paper ties Paper");
-    return 0;
+    res.textContent = "It's a tie! Paper ties Paper";
   }
   if (humanChoice === "scissors" && computerChoice === "paper") {
-    console.log("You win! Scissors beats Paper");
-    return 1;
+    res.textContent = "You win! Scissors beats Paper";
   }
   if (humanChoice === "scissors" && computerChoice === "rock") {
-    console.log("You lose! Rock beats Scissors");
-    return -1;
+    res.textContent = "You lose! Rock beats Scissors";
   }
   if (humanChoice === "scissors" && computerChoice === "scissors") {
-    console.log("It's a tie! Scissors ties Scissors");
-    return 0;
+    res.textContent = "It's a tie! Scissors ties Scissors";
   }
 }
 
